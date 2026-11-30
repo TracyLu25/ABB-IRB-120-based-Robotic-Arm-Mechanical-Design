@@ -1,0 +1,6 @@
+# SolidWorks temporary & lock files
+~$*.SLD*
+*.SLD*.tmp
+*.tmp
+Thumbs.db
+.DS_Store
