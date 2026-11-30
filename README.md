@@ -3,7 +3,7 @@
 Mechanical CAD models (SolidWorks) and 2D engineering drawings (PDF) for a 3-DOF industrial robotic arm inspired by the **ABB IRB 120** geometry and datasheet specifications.
 
 <p align="center">
-  <img src="./images/robot_3_dof_model.png" alt="3-DOF Robotic Arm SolidWorks 3D Model" width="420" />
+  <img src="./images/robot_3_dof_preview.png" alt="3-DOF Robotic Arm SolidWorks 3D Model" width="420" />
 </p>
 
 ## Project Overview
@@ -17,7 +17,7 @@ Mechanical CAD models (SolidWorks) and 2D engineering drawings (PDF) for a 3-DOF
 ```text
 robot-3-dof/
 ├── images/
-│   └── robot_3_dof_model.png         # 3D CAD assembly preview
+│   └── robot_3_dof_preview.png       # 3D CAD assembly preview
 ├── 2D_drawing/        # 14 PDF 2D engineering & assembly drawings
 │   ├── A-801-00.pdf   # Overall assembly drawing
 │   ├── B_*.pdf        # Base assembly, base link, rotary plate, electrical box cover
